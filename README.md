@@ -4,6 +4,8 @@
 
 Look at a crop, beehive, composter or cake and see how far along it is.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Growth of crops, stems, nether wart, cocoa, berries, torchflowers and pitcher plants, with a small bar that turns green when it is ripe.
