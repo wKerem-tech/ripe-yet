@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ripe-yet",
+  "version": "${version}",
+  "name": "Ripe Yet?",
+  "description": "Look at a crop, beehive, composter or cake and see how far along it is.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/ripe-yet",
+    "sources": "https://github.com/wKerem-tech/ripe-yet",
+    "issues": "https://github.com/wKerem-tech/ripe-yet/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/ripe-yet/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.ripeyet.RipeYet"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

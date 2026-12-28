@@ -1,0 +1,16 @@
+{
+  "key.category.ripe-yet.main": "Oldu mu?",
+  "key.ripe-yet.toggle": "Göster veya gizle",
+  "ripe-yet.on": "Oldu mu? açık",
+  "ripe-yet.off": "Oldu mu? kapalı",
+  "ripe-yet.ripe": "Oldu",
+  "ripe-yet.ready": "Hazır",
+  "ripe-yet.honey": "Bal %s / %s",
+  "ripe-yet.filled": "%s / %s",
+  "ripe-yet.slices": "%s dilim kaldı",
+  "ripe-yet.slice": "Son dilim",
+  "ripe-yet.dry": "Kuru",
+  "ripe-yet.wet": "Sulanmış",
+  "ripe-yet.power": "Güç %s",
+  "ripe-yet.none": "Boş"
+}

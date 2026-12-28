@@ -1,0 +1,16 @@
+{
+  "key.category.ripe-yet.main": "Ripe Yet?",
+  "key.ripe-yet.toggle": "Show or hide",
+  "ripe-yet.on": "Ripe Yet? is on",
+  "ripe-yet.off": "Ripe Yet? is off",
+  "ripe-yet.ripe": "Ripe",
+  "ripe-yet.ready": "Ready",
+  "ripe-yet.honey": "Honey %s of %s",
+  "ripe-yet.filled": "%s of %s",
+  "ripe-yet.slices": "%s slices left",
+  "ripe-yet.slice": "Last slice",
+  "ripe-yet.dry": "Dry",
+  "ripe-yet.wet": "Watered",
+  "ripe-yet.power": "Power %s",
+  "ripe-yet.none": "Empty"
+}

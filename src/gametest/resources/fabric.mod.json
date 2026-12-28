@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ripe-yet-test",
+  "version": "1.0.0",
+  "name": "Ripe Yet? play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.ripeyet.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "ripe-yet": "*"
+  }
+}
