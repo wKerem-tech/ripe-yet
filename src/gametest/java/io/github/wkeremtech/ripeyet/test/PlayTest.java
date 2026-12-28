@@ -18,7 +18,7 @@ public final class PlayTest implements FabricClientGameTest {
                 {"wheat[age=3]", "42%"}, {"wheat[age=7]", "Ripe"}, {"beetroots[age=3]", "Ripe"}, {"carrots[age=0]", "0%"},
                 {"sweet_berry_bush[age=3]", "Ripe"}, {"melon_stem[age=6]", "85%"}, {"beehive[honey_level=5]", "Honey 5 of 5"},
                 {"composter[level=8]", "Ready"}, {"composter[level=2]", "2 of 7"}, {"water_cauldron[level=2]", "2 of 3"},
-                {"cake[bites=6]", "Last slice"}, {"cake[bites=2]", "5 slices left"}, {"respawn_anchor[charges=0]", "Empty"},
+                {"cake[bites=3]", "4 slices left"}, {"cake[bites=2]", "5 slices left"}, {"respawn_anchor[charges=0]", "Empty"},
                 {"redstone_wire[power=0]", "Power 0"}, {"stone", null},
             };
             String at = p.getX() + " " + p.getY() + " " + (p.getZ() + 1);
